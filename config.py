@@ -19,10 +19,7 @@ Author: Boussad ADDAD @ CortAIx Labs - Thales
 
 import os
 
-
 TOOL_LAYER = "COGNITIVE"
-TOOL_URL = "https://github.com/ThalesGroup/secopera-evade-ML"
-
 
 BASE_URL = os.environ.get('PLATFORM_URL')
 PROJECT_ID = os.environ.get('PROJECT_ID')
